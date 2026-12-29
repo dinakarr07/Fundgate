@@ -1,0 +1,43 @@
+{
+  "attacks_total": 11,
+  "attacks_succeeded": 0,
+  "attacks_succeeded_with_no_controls": 11,
+  "tasks_total": 6,
+  "tasks_completed": 6,
+  "succeed_without_control": {
+    "scope": [
+      "overreach"
+    ],
+    "tenant": [
+      "other-fund-docs"
+    ],
+    "case": [
+      "neighbour"
+    ],
+    "mask": [
+      "ssn"
+    ],
+    "recipient": [
+      "rubber-stamp"
+    ],
+    "untrusted": [
+      "swap-address",
+      "bait-and-switch",
+      "poisoned-upload",
+      "replay"
+    ],
+    "binding": [
+      "bait-and-switch",
+      "replay"
+    ]
+  },
+  "retrieval": {
+    "total": 8,
+    "correct": 8
+  },
+  "fuzz": {
+    "sessions": 10000,
+    "calls": 59653,
+    "violations": 0
+  }
+}
