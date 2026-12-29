@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fundgate
 
 A policy gateway that sits between Claude agents and the systems of a benefit fund office. Agents
@@ -74,3 +75,6 @@ uvicorn --factory fundgate.server:app     # REST at /v1, MCP at /mcp
 ## How it was built
 
 Built with Claude, which wrote most of the code. `CLAUDE.md` holds the working rules.
+=======
+# Fundgate
+>>>>>>> 6c91dba54eaef8460efc126a542fd461ac33ee2b
